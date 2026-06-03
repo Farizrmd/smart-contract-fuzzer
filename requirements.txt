@@ -1,0 +1,13 @@
+fastapi==0.115.6
+uvicorn==0.34.0
+httpx==0.28.1
+pydantic==2.10.4
+python-dotenv==1.0.1
+openai==1.58.1
+slither-analyzer==0.10.4
+solc-select==1.0.4
+tenacity==9.0.0
+click==8.1.7
+rich==13.9.4
+pytest==8.3.4
+pytest-asyncio==0.25.0
